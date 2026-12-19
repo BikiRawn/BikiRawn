@@ -35,7 +35,19 @@ Building modern, responsive web applications with a focus on clean UI, performan
 
 ## 🤝 Connect With Me
 
-- Portfolio: https://bikibairagi.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/biki-bairagi-i19b/
+
+## 🤝 Connect with Me
+
+<p align="left">
+  <a href="mailto:bikicodes@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/biki-bairagi-i19b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://upwork.com/freelancers/~013c228753e36b034c?mp_source=share" target="_blank">
+    <img src="https://img.shields.io/badge/Upwork-14A800?style=flat&logo=upwork&logoColor=white" alt="Upwork"/>
+  </a>
+</p>
 
 </div>
