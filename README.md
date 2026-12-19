@@ -35,30 +35,6 @@ Building modern, responsive web applications with a focus on clean UI, performan
 
 ---
 
-## 🚀 Featured Projects
-
-### DeskLio
-A dashboard to manage projects, clients and deadlines.
-
-[Live Demo](https://desk-lioo.vercel.app/) · [Source Code](https://github.com/BikiRawn/DeskLio)
-
-### Luxivo
-A modern luxury car rental platform with a premium automotive UI.
-
-[Source Code](https://github.com/BikiRawn/Luxivo)
-
-### Travel-Yacht
-A responsive premium yacht travel website.
-
-[Source Code](https://github.com/BikiRawn/Travel-Yacht)
-
-### Dynamic Running Club
-A React website for events, workouts and club membership.
-
-[Source Code](https://github.com/BikiRawn/Dynamic---Running-Club)
-
----
-
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BikiRawn&show_icons=true&hide_border=true&theme=transparent)
