@@ -14,6 +14,7 @@ Building modern, responsive web applications with a focus on clean UI, performan
 ---
 
 ## 🚀 About Me
+Self-directed Software Developer building modern web apps with React, TypeScript & Next.js, focused on full-stack development and AI integration.
 
 - 💻 I build modern web applications using React and TypeScript.
 - 🎨 Interested in clean UI, responsive design and smooth interactions.
