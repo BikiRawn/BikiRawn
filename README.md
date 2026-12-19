@@ -7,8 +7,6 @@
 
 Building modern, responsive web applications with a focus on clean UI, performance and user experience.
 
-[Portfolio](https://bikibairagi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/biki-bairagi-i19b/)
-
 </div>
 
 ---
@@ -32,14 +30,6 @@ Building modern, responsive web applications with a focus on clean UI, performan
 **Tools:** Git, GitHub
 
 **Currently Learning:** Node.js, PostgreSQL
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BikiRawn&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BikiRawn&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
