@@ -18,8 +18,8 @@ Self-directed Software Developer building modern web apps with React, TypeScript
 
 - 💻 I build modern web applications using React and TypeScript.
 - 🎨 Interested in clean UI, responsive design and smooth interactions.
-- 🧠 Currently expanding my knowledge of backend development.
-- 🌱 Learning Node.js, PostgreSQL and scalable application architecture.
+- 🧠 Knowledge of backend development fundamentals, exploring advanced concepts.
+- ⚙️ Working knowledge of Node.js and PostgreSQL, exploring deeper implementation.
 - 🎯 Working towards becoming a Full-Stack Software Engineer.
 
 ---
