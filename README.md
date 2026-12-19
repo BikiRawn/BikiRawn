@@ -4,7 +4,7 @@
 # Hey, I'm Biki 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Software+Developer+%7C+React+%E2%80%A2+TypeScript+%E2%80%A2+Next.js&repeat=false" alt="Software Developer | React • TypeScript • Next.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Software+Developer+%7C+React+%E2%80%A2+TypeScript+%E2%80%A2+Next.js&repeat=true" alt="Software Developer | React • TypeScript • Next.js" />
 </p>
 
 Building modern, responsive web applications with a focus on clean UI, performance and user experience.
