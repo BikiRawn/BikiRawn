@@ -6,7 +6,7 @@
 ### Software Developer | React • TypeScript • Next.js
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Software+Developer&repeat=false" alt="Software Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Software+Developer&repeat=true" alt="Software Developer | React • TypeScript • Next.js" />
 </p>
 
 
